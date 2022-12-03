@@ -1,0 +1,1 @@
+Equipo de desarrollo los pepitos, todos los derechos reservados
